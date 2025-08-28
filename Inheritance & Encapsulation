@@ -1,0 +1,19 @@
+class Superhero:
+    def _init_(self, name, power, level):
+        self.name = name
+        self.power = power
+        self.__level = level  # Private attribute
+
+    def display_info(self):
+        print(f"{self.name} has the power of {self.power}.")
+
+    def get_level(self):
+        return self.__level
+
+class FlyingHero(Superhero):
+    def _init_(self, name, power, level, flight_speed):
+        super()._init_(name, power, level)
+        self.flight_speed = flight_speed
+
+    def display_info(self):
+        print(f"{self.name} flies at {self.flight_speed} km/h using {self.power} power.")
